@@ -17,14 +17,18 @@ The system shall be a web-based application, accessible and operable exclusively
 
 1. For an unregistered/unlogged user, the front page shall present a selection of posts from the most active communities; this selection may include the most recent posts, most popular posts, and posts from communities geographically close to the location of this unregistered/unlogged user.
 1. For registered/logged-in users, the home page shall present the updates (recent activities) from the communities this user is subscribed to, as well as posts of the users he/she follows.
+1. The system shall offer personalized content recommendations to users based on their activity history and preferences to enhance user engagement.
 
 ## Registration
 
-For a user to register, the system shall require an email, a name (or nickname), and a password.
+1. For a user to register, the system shall require an email, a name (or nickname), and a password.
+1. The system shall implement CAPTCHA verification during registration to prevent automated bot registrations.
 
-## Authentication
+## Authentication (logging-in)
 
-After registration, the system shall authenticate users by the email and password they provided during registration.
+1. The system shall authenticate users attempting to log in by the email and password they provided during registration.
+1. Users shall have the ability to recover their accounts through a secure account recovery process if they forget their login credentials.
+
 
 ## Types of Users
 
@@ -38,6 +42,8 @@ After registration, the system shall authenticate users by the email and passwor
 1. Users across the system shall be able to message one another by sending direct messages via asynchronous communication means, without the expectation of immediate response. Users may choose to "follow" other users thus becoming followers. 
 1. A user may follow any other user registered in the system. 
 1. Where a user follows other users, the followed users' posts shall be displayed on the follower's home page.
+1. The system shall include a feature for users to report direct messages that violate community guidelines or terms of service.
+
 
 ## Community Administration
 
@@ -45,9 +51,11 @@ After registration, the system shall authenticate users by the email and passwor
 1. The community administrator may leave the community he/she created. Before doing so, he/she shall designate at least one member of the community as a community administrator. 
 1. The community administrator shall not have the right to unsubscribe community members.
 
+
 ## Creating a Community
 
 1. Any user registered and logged in the system may create a community. When a user creates a community, the system shall assign the role "community administrator" to that user. 
+1. The system shall offer a set of customizable templates for community creation to ensure consistency in community appearance and structure.
 1. When a user is creating a community, the system shall check that the community name is unique. 
 1. When a user is creating a community, the minimum information to finalize the creation process shall be community name and community description.
 
@@ -70,11 +78,14 @@ The community administrator shall be able to archive a community.
 
 ## Moderation within Communities
 
+1. Community rules and guidelines shall be prominently displayed for new members upon joining and accessible at all times to all community members.
 1. A community administrator may assign the role of community moderator to any community member, as well as to himself/herself. 
 1. A community moderator may delete posts and comments that contain offensive content. 
 1. Types of offensive content shall be described in the community rules. 
 1. A moderator shall be able to suspend community members by temporarily blocking their ability to post new content, react to new content, or reply to new content. 
 1. A moderator shall hold an exclusive right to unsubscribe a community member.
+1. The system shall incorporate automated moderation tools that use keyword filtering to identify and flag offensive content to moderators.
+
 
 ## Communication in Communities
 
@@ -93,7 +104,9 @@ The community administrator shall be able to archive a community.
 
 ## Interaction within Communities
 
-1. Community members shall be able to leave comments on posts in the communities. Community members shall be able to leave reactions on posts in the communities. 
+1. Community members shall be able to leave comments on posts in the communities. 
+1. The system shall support multimedia posts, allowing users to include images, videos, and links within their posts.
+1. Community members shall be able to leave reactions on posts in the communities.
 1. These reactions shall be represented by a predefined set of emoticons, enabling users to convey a range of emotions towards the post. 
 1. The post writer shall be notified about comments and reactions to his/her post. 
 1. Community members shall be able to flag posts and comments that contain offensive content. 
