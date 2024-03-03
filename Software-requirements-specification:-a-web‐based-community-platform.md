@@ -8,7 +8,7 @@ The system of the web-based community platform shall provide a user with a wide 
 
 The system shall be a web-based application, accessible and operable exclusively through standard web browsers without the need for any specialized client-side software installation.
 
-## User Interface Design
+## User Interface
 
 1. The system shall present information to users in a feed-like format, enabling dynamic content streaming based on user preferences and interactions. 
 1. Feed content will be categorizable and filterable through the use of content tags and page view filters.
@@ -21,8 +21,9 @@ The system shall be a web-based application, accessible and operable exclusively
 
 ## Registration
 
-1. For a user to register, the system shall require an email, a name (or nickname), and a password.
+1. For a user to register, the system shall require, as a minimum, an email, a name (or nickname), a password, and a description in the user profile.
 1. The system shall implement CAPTCHA verification during registration to prevent automated bot registrations.
+1. After the user has registered, the system creates his/her minimal user profile with the information the user provided during the registration.
 
 ## Authentication (logging-in)
 
@@ -52,31 +53,31 @@ The system shall be a web-based application, accessible and operable exclusively
 1. The community administrator shall not have the right to unsubscribe community members.
 
 
-## Creating a Community
+### Creating a Community
 
 1. Any user registered and logged in the system may create a community. When a user creates a community, the system shall assign the role "community administrator" to that user. 
 1. The system shall offer a set of customizable templates for community creation to ensure consistency in community appearance and structure.
 1. When a user is creating a community, the system shall check that the community name is unique. 
 1. When a user is creating a community, the minimum information to finalize the creation process shall be community name and community description.
 
-## Visibility
+### Community visibility
 
 1. When creating a community, the creator may make the community either public or private. 
 1. If the community is private, all user posts shall be private. 
 1. If the community is public, a subscribed user who starts a post shall be able to select post visibility either as public or private. 
 1. All comments and reactions to a post whose visibility mode is private shall also be private.
 
-## Deleting a Community
+### Deleting a Community
 
 1. Deleting communities is not possible in the system.
 1. Only a community administrator shall be able to archive the community he/she administers.
 
-## Archiving a Community
+### Archiving a Community
 
 Archiving the community means... 
 The community administrator shall be able to archive a community.
 
-## Moderation within Communities
+### Moderation within Communities
 
 1. Community rules and guidelines shall be prominently displayed for new members upon joining and accessible at all times to all community members.
 1. A community administrator may assign the role of community moderator to any community member, as well as to himself/herself. 
@@ -95,14 +96,14 @@ The community administrator shall be able to archive a community.
 1. A community member may unsubscribe from any and all communities. 
 1. Subscription to private communities for new members shall be by invitation only.
 
-## Contributing to Communities
+### Contributing to Communities
 
 1. User contribution posts in communities shall be enforced to conform to the post structure for this community. 
 1. Post structures are enforced by the community creator at the time of creating the community. 
 1. A community member may edit and delete their posts at any time; upon doing so, the system shall tag the post as "edited", or shall replace the post with a "deleted" tag, as appropriate. 
 1. Post structures may be changed by the community creator.
 
-## Interaction within Communities
+### Interaction within Communities
 
 1. Community members shall be able to leave comments on posts in the communities. 
 1. The system shall support multimedia posts, allowing users to include images, videos, and links within their posts.
@@ -115,12 +116,19 @@ The community administrator shall be able to archive a community.
 ## Content Management within Communities
 
 ### Tagging Content
+1. A user may choose to append a tag to his/her post and shall be free to define a tag.
+1. When a user is creating a post, the system shall offer him/her a list of tags previously defined by this user, as well as a list of top 10 popular tags within the community.
 
 ### Searching and Filtering Content
 
 #### Basic Search
+1. The system shall allow text search across posts, comments, community, and user profiles in all public communities, including archived ones.
+1. Basic Search shall provide an option to include or exclude content from archived communities in the search results.
+1. Users shall have the ability to sort search results by relevance, date (newest or oldest first), and popularity (e.g., number of reactions or comments).
 
 #### Advanced Search
-
-#### Filtering (see User Interface Design)
-
+1. Sorting as described in Basic Search 2. shall apply to advanced search.
+1. The system shall allow users to perform advanced searches using a combination of text, tags, author names, and time frames(e.g., created or updated within a time frame).
+1. Advanced Search shall offer filters to limit searches by content type (e.g., posts, comments, user profiles, and community descriptions).
+1. The system shall enable users to filter search results by a specific community by typing in the community name.
+1. In the Advanced Search interface users shall be able to use search operators (e.g., AND, OR, NOT).
