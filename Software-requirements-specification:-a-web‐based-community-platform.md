@@ -139,5 +139,5 @@ The system shall be a web-based application, accessible and operable exclusively
 1. Sorting as described in Basic Search 2. shall apply to advanced search.
 1. The system shall allow users to perform advanced searches using a combination of text, tags, author names, and time frames(e.g., created or updated within a time frame).
 1. Advanced Search shall offer filters to limit searches by content type (e.g., posts, comments, user profiles, and community descriptions).
-1. The system shall enable users to filter search results by a specific community by typing in the community name.
+1. The system shall enable users to filter search results by a specific community by typing in the community name in the specially designated field on the advanced search pane.
 1. In the Advanced Search interface users shall be able to use search operators (e.g., AND, OR, NOT).
