@@ -8,30 +8,30 @@ The system of the web-based community platform shall provide a user with a wide 
 
 The system shall be a web-based application, accessible and operable exclusively through standard web browsers without the need for any specialized client-side software installation.
 
-## User Interface
+## User Interface in the system
 
 1. The system shall present information to users in a feed-like format, enabling dynamic content streaming based on user preferences and interactions. 
 1. Feed content will be categorizable and filterable through the use of content tags and page view filters.
 
-## Front and Home Page of the System
+## Front and Home Page of the system
 
 1. For an unregistered/unlogged user, the front page shall present a selection of posts from the most active communities; this selection may include the most recent posts, most popular posts, and posts from communities geographically close to the location of this unregistered/unlogged user.
 1. For registered/logged-in users, the home page shall present the updates (recent activities) from the communities this user is subscribed to, as well as posts of the users he/she follows.
 1. The system shall offer personalized content recommendations to users based on their activity history and preferences to enhance user engagement.
 
-## Registration
+## Registration in the system
 
 1. For a user to register, the system shall require, as a minimum, an email, a name (or nickname), a password, and a description in the user profile.
 1. The system shall implement CAPTCHA verification during registration to prevent automated bot registrations.
 1. After the user has registered, the system creates his/her minimal user profile with the information the user provided during the registration.
 
-## Authentication (logging-in)
+## Authentication (logging-in) in the system
 
 1. The system shall authenticate users attempting to log in by the email and password they provided during registration.
 1. Users shall have the ability to recover their accounts through a secure account recovery process if they forget their login credentials.
 
 
-## Types of Users
+## Types of Users in the system
 
 1. Immediately upon registering with the system and before joining any community, all users shall be of type "user".
 1. Upon joining a community, a user shall be assigned the type "community member" by the system.
@@ -55,10 +55,14 @@ The system shall be a web-based application, accessible and operable exclusively
 
 ### Creating a Community
 
-1. Any user registered and logged in the system may create a community. When a user creates a community, the system shall assign the role "community administrator" to that user. 
+1. Any user registered and logged in the system may create a community. 
+1. When a user creates a community, the system shall assign the role "community administrator" to that user. 
 1. The system shall offer a set of customizable templates for community creation to ensure consistency in community appearance and structure.
 1. When a user is creating a community, the system shall check that the community name is unique. 
 1. When a user is creating a community, the minimum information to finalize the creation process shall be community name and community description.
+
+### Editing a Community
+1. After a community is created, the community administrator shall be able to edit its 
 
 ### Community visibility
 
@@ -69,13 +73,16 @@ The system shall be a web-based application, accessible and operable exclusively
 
 ### Deleting a Community
 
-1. Deleting communities is not possible in the system.
-1. Only a community administrator shall be able to archive the community he/she administers.
+1. The system shall not provide any mechanism to delete a community once it is created.
 
 ### Archiving a Community
 
-Archiving the community means... 
-The community administrator shall be able to archive a community.
+1. The system shall provide a process for community administrators to archive the community.
+1. This process shall include confirmation steps to prevent accidental archiving.
+1. When archived, the community shall become read-only for all users, including community members and administrators. 
+1. The system shall ensure that no new posts, comments, or reactions can be added to the archived community
+1. Archived public community content shall remain viewable and searchable for the system users.
+1. Archived private community content shall remain viewable and searchable for its community members only.
 
 ### Moderation within Communities
 
