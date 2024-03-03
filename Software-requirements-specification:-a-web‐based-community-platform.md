@@ -27,10 +27,10 @@ After registration, the system shall authenticate users by the email and passwor
 
 ## Types of Users
 
-- Immediately upon registering with the system and before joining any community, all users shall be of type "user".
-- Upon joining a community, a user shall be assigned the type "community member" by the system.
-- The system shall assign the role of "community administrator" to the user immediately upon him/her creating a community.
-- The community administrator may assign the role of "community moderator" to at least one community member or himself/herself.
+1. Immediately upon registering with the system and before joining any community, all users shall be of type "user".
+1. Upon joining a community, a user shall be assigned the type "community member" by the system.
+1. The system shall assign the role of "community administrator" to the user immediately upon him/her creating a community.
+1. The community administrator may assign the role of "community moderator" to at least one community member or himself/herself.
 
 ## User Communication in the System
 
