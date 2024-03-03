@@ -8,11 +8,11 @@ The system shall be a web-based application, accessible and operable exclusively
 
 User interface design
 The system shall present information to users in a feed-like format, enabling dynamic content streaming based on user preferences and interactions. 
-Feed content will be categorizable and filterable through the use of tags.
+Feed content will be categorizable and filterable through the use of content tags and page view filters.
 
 Front/home page of the system
 For an unregistered/unlogged user, the front page shall present a selection of posts from the most active communities; this selection may include the most recent posts, most popular posts, and posts from communities geographically close to the location of this unregistered/unlogged user.
-For registered/logged-in users, the front page shall present the updates (recent activities) from the communities this user is subscribed to.
+For registered/logged-in users, the front page shall present the updates (recent activities) from the communities this user is subscribed to, as well as posts of the users he/she follows.
 
 Registration
 For a user to register, the system shall require an email, a name (or nickname), and a password.
@@ -27,7 +27,9 @@ The system shall assign the role of "community administrator" to the user immedi
 The community administrator may assign the role of "community moderator" to at least one community member or himself/herself.
 
 User communication in the system
-Users shall be able to message one another by sending direct messages via asynchronous communication means, without the expectation of immediate response. 
+Users across the system shall be able to message one another by sending direct messages via asynchronous communication means, without the expectation of immediate response.
+Users may choose to "follow" other users thus becoming followers. A user may follow any other user registered in the system.
+Where a user follows other users, the followed users' posts shall be displayed on the follower's 
 
 
 Community administration
@@ -38,6 +40,8 @@ The community administrator shall not have the right to unsubscribe community me
 Creating a community
 Any user registered and logged in the system may create a community.
 When a user creates a community, the system shall assign the role "community administrator" to that user.
+When a user is creating a community, the system shall check that the community name is unique.
+When a user is creating a community, the minimum information to finalize the creation process shall be community name and community description.
 
 Visibility
 When creating a community, the creator may make the community either public or private. If the community is private, all user posts shall be private.
@@ -82,7 +86,7 @@ Community members shall be able to leave comments on posts in the communities.
 Community members shall be able to leave reactions on posts in the communities. These reactions shall be represented by a predefined set of emoticons, enabling users to convey a range of emotions towards the post. 
 The post writer shall be notified about comments and reactions to his/her post.
 Community members shall be able to flag posts and comments that contain offensive content.
-The system shall notify the community moderator(s) about flagged posts and comments by sending them an automated direct message with the following structure: "[Community member username] flagged [link to flagged content] as []"
+The system shall notify the community moderator(s) about flagged posts and comments by sending them an automated direct message with the following structure: "[Community member username] flagged [link to flagged content]"
 
 
 
