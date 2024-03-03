@@ -1,3 +1,5 @@
+# Software requirements specification: a web‐based community platform
+
 Purpose of the web-based community platform
 The system of the web-based community platform shall provide a user with a wide array of pre-defined tools and options for selection to construct a community centered around a user-defined topic.
 
@@ -19,18 +21,28 @@ Authentication
 After registration, the system shall authenticate users by the email and password they provided during registration.
 
 Types of users
-All users shall be of type "user". Moderators and community creators will additionally be of type "moderator" and "community creator", respectively.
+Immediately upon registering with the system and before joining any community, all users shall be of type "user".
+Moderators and community creators will additionally be of type "community moderator" and "community creator", respectively.
+Upon joining a community, a user shall be of type "community member".
 
 Creating a community
 
+Visibility
+When creating a community, the creator may make the community either public or private. If the community is private, all user posts shall be private.
+If the community is public, a subscribed user who starts a post shall be able to select post visibility either as public or private.
+All comments and reactions to a post whose visibility mode is private shall also be private.
 
 Communication
 
 Subscribing to communities
 
+Subscription to private communities for new members shall be by invitation only.
+
+
 Contributing to communities
 User contribution posts in communities shall conform to the post structure required for this type of community. 
-Post structures are forced by the community creator at the time of creating the community. Post structures may be changed by the community
+Post structures are forced by the community creator at the time of creating the community. Post structures may be changed by the community.
+
 
 Post interaction
 Users shall be able to reply to posts.
