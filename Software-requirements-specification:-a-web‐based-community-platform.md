@@ -100,14 +100,16 @@ The system shall be a web-based application, accessible and operable exclusively
 ### Subscribing to Communities
 
 1. A registered and logged-in user of the system may subscribe to and become a member of any number of communities. 
-1. A community member may unsubscribe from any and all communities. 
+1. A community member may unsubscribe and stop being a member of any and all communities he had been a member of before. 
 1. Subscription to private communities for new members shall be by invitation only.
 
 ### Contributing to Communities
 
 1. User contribution posts in communities shall be enforced to conform to the post structure for this community. 
 1. Post structures are enforced by the community creator at the time of creating the community. 
+1. Before posting a post to a community, the system shall verify that the post has a title, its body meets the minimum required character length, and that the text in the body does not exceed the maximum length.
 1. A community member may edit and delete their posts at any time; upon doing so, the system shall tag the post as "edited", or shall replace the post with a "deleted" tag, as appropriate. 
+1. A community member shall be able to accept or ignore the spell-checker suggestions.
 1. Post structures may be changed by the community creator.
 
 ### Interaction within Communities
