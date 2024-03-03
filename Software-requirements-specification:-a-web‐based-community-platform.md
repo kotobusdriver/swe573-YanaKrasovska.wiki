@@ -33,6 +33,7 @@ Users shall be able to message one another by sending direct messages via asynch
 Community administration
 Any community may have up to five community administrators and an unlimited number of community moderators.
 The community administrator may leave the community he/she created. Before doing so, he/shall designate at least one member of the community as a community administrator.
+The community administrator shall not have the right to unsubscribe community members.
 
 Creating a community
 Any user registered and logged in the system may create a community.
@@ -48,23 +49,42 @@ No one shall be able to delete a community.
 Only the community creator shall be able to archive a community.
 
 Archiving a community
-what happens
+Archiving the community means... 
+The community administrator shall be able to archive a community.
+
+
+Moderation within communities
+A community administrator may assign the role of community moderator to any community member, as well as to himself/herself.
+A community moderator may delete posts and comments that contain offensive content.
+Types of offensive content shall be described in the community rules.
+A moderator shall be able to suspend community members by temporarily blocking their ability to post new content, react to new content, or reply to new content.
+A moderator shall hold an exclusive right to unsubscribe a community member.
+
 
 Communication in communities
 
 Subscribing to communities
+A registered and logged-in user of the system may subscribe to and become a member of any number of communities.
+A community member may unsubscribe from any and all communities.
 Subscription to private communities for new members shall be by invitation only.
 
 
 Contributing to communities
+
 User contribution posts in communities shall be enforced to conform to the post structure for this community. 
 Post structures are forced by the community creator at the time of creating the community. 
+A community member may edit and delete their posts at any time; upon doing so, the system shall tag the post as "edited", or shall replace the post with a "deleted" tag, as appropriate.
 Post structures may be changed by the community creator.
 
 
 Interaction within communities
-Users shall be able to reply to posts.
-Post writer shall be notified about replies to his/her post.
+Community members shall be able to leave comments on posts in the communities.
+Community members shall be able to leave reactions on posts in the communities. These reactions shall be represented by a predefined set of emoticons, enabling users to convey a range of emotions towards the post. 
+The post writer shall be notified about comments and reactions to his/her post.
+Community members shall be able to flag posts and comments that contain offensive content.
+The system shall notify the community moderator(s) about flagged posts and comments by sending them an automated direct message with the following structure: "[Community member username] flagged [link to flagged content] as []"
+
+
 
 Content management within communities
 Tagging content
@@ -75,10 +95,7 @@ Basic search
 Advanced search
 Filtering (see User interface design)
 
-Moderation within communities
-A community administrator may assign the role of community moderator to any community member, as well as to himself/herself.
-A community moderator may delete posts and comments that contain offensive content.
-Types of offensive content shall be described in the community rules.
+
 
 
 
