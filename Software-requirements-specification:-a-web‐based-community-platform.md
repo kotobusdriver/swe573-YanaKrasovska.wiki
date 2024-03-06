@@ -145,3 +145,7 @@ The system shall be a web-based application, accessible and operable exclusively
 ## User Story Map
 [Story Map for Communities - Example - Feature map](https://github.com/kotobusdriver/swe573-YanaKrasovska/assets/142172434/2fb2b5de-de0b-461e-86eb-839e60beef05)
 
+## System mockups
+
+### Home page for logged user
+[Home page for logged user mockup](https://drive.google.com/file/d/1EJQVYb5QT0mTtJG2hX6z-OomtaAqa-Rg/view?usp=drive_link)
