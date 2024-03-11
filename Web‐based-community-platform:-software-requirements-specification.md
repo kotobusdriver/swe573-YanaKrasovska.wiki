@@ -148,4 +148,6 @@ The system shall be a web-based application, accessible and operable exclusively
 ## System mockups
 
 ### Home page for logged user
-[Home page for logged user mockup](https://drive.google.com/file/d/1EJQVYb5QT0mTtJG2hX6z-OomtaAqa-Rg/view?usp=drive_link)
+[Home page for logged user mockup](https://github.com/kotobusdriver/swe573-YanaKrasovska/assets/142172434/49230db4-7de6-4ffd-bd88-3c8634d83b64)
+
+### Feed for logged user
