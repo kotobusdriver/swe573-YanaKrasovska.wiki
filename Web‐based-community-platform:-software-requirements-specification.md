@@ -77,11 +77,11 @@ The system shall be a web-based application, accessible and operable exclusively
 1. In a private community, all comments and reactions to posts shall also be private and visible only to the community members.
 
 
-### VII.C. Deleting a Community
+### VII.D. Deleting a Community
 
 1. The system shall not provide any mechanism to delete a community once it is created.
 
-### VII.D. Archiving a Community
+### VII.E. Archiving a Community
 
 1. The system shall provide a process for community administrators to archive the community.
 1. This process shall include confirmation steps to prevent accidental archiving.
@@ -90,7 +90,7 @@ The system shall be a web-based application, accessible and operable exclusively
 1. Archived public community content shall remain viewable and searchable for the system users.
 1. Archived private community content shall remain viewable and searchable for its community members only.
 
-### VII.E. Moderation within Communities
+### VII.F. Moderation within Communities
 
 1. Community rules and guidelines shall be prominently displayed for new members upon joining and accessible at all times to all community members.
 1. A community administrator may assign the role of community moderator to any community member, as well as to himself/herself. 
