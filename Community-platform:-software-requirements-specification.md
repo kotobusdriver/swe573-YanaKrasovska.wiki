@@ -66,6 +66,7 @@ The system shall be a web-based application, accessible and operable exclusively
 1. A community shall have two visibility modes: public and private.
 1. Having created a community, the community administrator shall be able to create and save a template for all posts in that community.
 1.1. The post templates created and saved by the community administrator shall be made available to all members of that community at the time of writing and sending a post in that community.
+1.1. The system shall ensure that all user contributions within a community adhere to one of the pre-defined post templates (see above) for that community, to maintain consistency and quality of content across the community.
 
 ### VII.B. Editing a Community
 1. After a community is created, the community administrator shall be able to edit the text in its profile fields; the community administrator shall not be able to edit the name of the community.
@@ -150,7 +151,10 @@ The system shall be a web-based application, accessible and operable exclusively
 
 ## X. Types of Data in the System
 
-Textual Content: posts, comments, community descriptions, user profiles, messages, and tags. Text fields have minimum and maximum length requirements to ensure clarity and conciseness.
-Multimedia Content: images, videos, and links within posts, allowing communities to share and discuss visual and multimedia resources effectively.
-User Data: registration information, including email, name or nickname, password, and a brief description in the user's profile. Also includes user types (user, community member, community administrator, community moderator) and their interactions within the system (follows, messages, etc.).
-Community Data: community names, descriptions, visibility settings (public or private), and post templates designed by community administrators to standardize content creation within the community.
+* Textual Content: posts, comments, community descriptions, user profiles, messages, and tags. Text fields have minimum and maximum length requirements to ensure clarity and conciseness.
+
+* Multimedia Content: images, videos, and links within posts, allowing communities to share and discuss visual and multimedia resources effectively.
+
+* User Data: registration information, including email, name or nickname, password, and a brief description in the user's profile. Also includes user types (user, community member, community administrator, community moderator) and their interactions within the system (follows, messages, etc.).
+
+* Community Data: community names, descriptions, visibility settings (public or private), and post templates designed by community administrators to standardize content creation within the community.
