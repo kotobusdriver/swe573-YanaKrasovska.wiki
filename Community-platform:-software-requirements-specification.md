@@ -1,5 +1,8 @@
 # Software Requirements Specification: A Web-Based Community Platform
 
+## Definition of a community within the system-to-be
+A community within this system is defined as a user-created, thematic space centered around a specific topic or interest. Communities are structured around posts, comments, and interactions that follow a predefined set of rules and guidelines. 
+
 ## Purpose of the Web-Based Community Platform
 
 The system of the web-based community platform shall provide a user with a wide array of pre-defined tools and options for selection to construct a community centered around a user-defined topic.
@@ -144,3 +147,10 @@ The system shall be a web-based application, accessible and operable exclusively
 1. Advanced Search shall offer filters to limit searches by content type (e.g., posts, comments, user profiles, and community descriptions).
 1. The system shall enable users to filter search results by a specific community by typing in the community name in the specially designated field on the advanced search pane.
 1. In the Advanced Search interface users shall be able to use search operators (e.g., AND, OR, NOT).
+
+## X. Types of Data in the System
+
+Textual Content: posts, comments, community descriptions, user profiles, messages, and tags. Text fields have minimum and maximum length requirements to ensure clarity and conciseness.
+Multimedia Content: images, videos, and links within posts, allowing communities to share and discuss visual and multimedia resources effectively.
+User Data: registration information, including email, name or nickname, password, and a brief description in the user's profile. Also includes user types (user, community member, community administrator, community moderator) and their interactions within the system (follows, messages, etc.).
+Community Data: community names, descriptions, visibility settings (public or private), and post templates designed by community administrators to standardize content creation within the community.
