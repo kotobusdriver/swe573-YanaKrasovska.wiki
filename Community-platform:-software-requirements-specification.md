@@ -64,9 +64,7 @@ The system shall be a web-based application, accessible and operable exclusively
 1. When a user is creating a community, the system shall check that the community name is unique. 
 1. When a user is creating a community, the minimum information to complete the creation process shall be entering the community name, community description and setting the community visibility in the relevant fields of the community profile.
 1. A community shall have two visibility modes: public and private.
-1. Having created a community, the community administrator shall be able to create and save a template for all posts in that community.
-1.1. The post templates created and saved by the community administrator shall be made available to all members of that community at the time of writing and sending a post in that community.
-1.1. The system shall ensure that all user contributions within a community adhere to one of the pre-defined post templates (see above) for that community, to maintain consistency and quality of content across the community.
+1. As part of the community creation process, the community administrator shall be able to create and save a template for all posts in that community.
 
 ### VII.B. Editing a Community
 1. After a community is created, the community administrator shall be able to edit the text in its profile fields; the community administrator shall not be able to edit the name of the community.
