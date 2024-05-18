@@ -7,8 +7,9 @@ This corresponds to the requirements III.1, IV.1, V.3, VII.A.1, VIII.B.1,
 
 ### Infrastructure and design
 The system architecture contains three main parts: web UI, backend, and database. The web UI is a React-based Node.js served project; the backend is a Spring Boot application developed with Java, and the database is a Postgres database. 
-Implementation. Backend is using a layered architecture staring from REST controllers that accept requests from the UI, going thru workflows to execute use cases. Workflows delegate database-related operations to the repositories layer that enable database persistence. Reusable functionalities are handled by Service classes.
+Implementation. Backend is using a layered architecture staring from REST controllers that accept requests from the UI, going thru workflows to execute use cases. Workflows delegate database-related operations to the repositories layer that enable database persistence. Reusable functionalities are handled by Service classes. For an example of the calls flow and sequence diagram modelled on scenario 1, see the below chart:
 
+![Scenario01_SequenceDoagram_CreateCommunity](https://github.com/kotobusdriver/swe573-YanaKrasovska/assets/142172434/4592100f-d626-431e-87e1-678728ad30cc)
 
 
 ### Implementation reflections
