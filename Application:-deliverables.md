@@ -9,3 +9,6 @@
 | [Docker instruction to run the application locally](https://github.com/kotobusdriver/swe573-YanaKrasovska/blob/main/README.md)| 
 | [User manual](https://github.com/kotobusdriver/swe573-YanaKrasovska/wiki/Application:-user-manual)| 
 | [Video demo](https://drive.google.com/file/d/1hxakrEdNpWtnSzzEUMibRoIjfudg2NmN/view?usp=drive_link)| 
+| [Project repository](https://github.com/kotobusdriver/swe573-YanaKrasovska/tree/main)|
+| Final project report| 
+
